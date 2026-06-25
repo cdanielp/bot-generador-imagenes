@@ -1,0 +1,4 @@
+# Permite que pnpm ejecute el script de instalacion de esbuild (lo usa "tsx").
+# Sin esto, pnpm 10+ bloquea esos scripts por seguridad y la instalacion se queda a medias.
+allowBuilds:
+  esbuild: true

@@ -1,0 +1,17 @@
+# Dependencias instaladas (se regeneran con: pnpm install)
+node_modules
+
+# Variables secretas: NUNCA se suben
+.env
+
+# Bases de datos locales
+*.db
+
+# Codigo compilado (se regenera con: pnpm build)
+dist
+
+# Logs y basura del sistema
+*.log
+npm-debug.log*
+pnpm-debug.log*
+.DS_Store
